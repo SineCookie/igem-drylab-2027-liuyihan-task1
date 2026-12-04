@@ -1,0 +1,14 @@
+receptor = prep/receptor_3PTB.pdbqt
+ligand = prep/ligand_BEN.pdbqt
+
+center_x = -1.759
+center_y = 14.461
+center_z = 16.916
+
+size_x = 22
+size_y = 22
+size_z = 22
+
+exhaustiveness = 32
+num_modes = 9
+seed = 42
